@@ -1,14 +1,12 @@
 # terraform-provider-tychuepro
 
-**tychuepro** is a staging fork of akr4's Philips Hue provider for upstream contributions,
-including Bridge Pro resources and light power-up. It tracks upstream without a provider rename,
-separate releases or its own registry listing. [PLAN.md](PLAN.md) holds the contribution plan and
-[HANDOVER.md](HANDOVER.md) the working context.
+This staging fork contributes Bridge Pro resources and light power-up support to
+[akr4/terraform-provider-hue](https://github.com/akr4/terraform-provider-hue).
+The house uses upstream’s provider from `registry.terraform.io/akr4/hue`.
+The fork publishes no provider releases. [PLAN.md](PLAN.md) lists the proposed contributions.
 
-This is a fork of [akr4/terraform-provider-hue](https://github.com/akr4/terraform-provider-hue)
-by akr4, forked at `f8e17db` (2026-09-26). The provider core, the fake bridge, the import tooling
-and the CLI are theirs; generic fixes are offered back upstream as pull requests. The licence stays
-MIT, with upstream and fork attribution kept ([LICENSE](LICENSE)).
+Upstream owns the provider core, fake bridge, import tooling and CLI. The upstream and fork
+attribution is in [LICENSE](LICENSE).
 
 "Philips Hue" is a trademark of Signify. This project is not affiliated with or endorsed by
 Signify.
@@ -16,7 +14,6 @@ Signify.
 ---
 
 ## Upstream README
-
 
 A Terraform provider for Philips Hue API v2, with a companion CLI, `hue-tf`.
 Manage rooms, zones, scenes, [smart scenes](docs/smart-scenes.md), switch
